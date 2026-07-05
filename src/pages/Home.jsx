@@ -10,15 +10,7 @@ import {
   IconArrow,
   IconCheck,
 } from "../components/Icons.jsx";
-
-import {
-  scooters,
-  reviews,
-  stats,
-  heroImage,
-  heroVideo,
-  electricVideo,
-} from "../data.js";
+import { scooters, reviews, stats, heroVideo, } from "../data.js";
 
 const features = [
   {
@@ -82,8 +74,7 @@ export default function Home() {
             muted
             loop
             playsInline
-            preload="metadata"
-            poster={heroImage}
+            preload="auto"
           >
             <source src={heroVideo} type="video/mp4" />
           </video>
