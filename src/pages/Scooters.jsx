@@ -47,37 +47,42 @@ export default function Scooters() {
             ))}
           </div>
 
-          <div className="mt-12 grid gap-6 lg:grid-cols-3">
+          <div className="mt-12 grid gap-7 lg:grid-cols-3">
             {list.map((s, i) => (
               <Reveal key={s.id} delay={i * 70}>
-                <article className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-zinc-950 shadow-xl shadow-black/20">
-                  <div className="bg-zinc-900 p-4">
-                    <img src={s.img} alt={s.name} className="h-48 w-full rounded-[1.25rem] object-cover" />
+                <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-zinc-950/95 shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-lime-400/25">
+                  <div className="aspect-4/3 overflow-hidden bg-zinc-900">
+                    <img
+                      src={s.img}
+                      alt={s.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
                   </div>
-                  <div className="p-6">
+                  <div className="flex grow flex-col p-6">
                     <span className="inline-flex rounded-full border border-lime-400/30 bg-lime-400/10 px-3 py-1 text-sm font-medium text-lime-300">
                       {s.tag}
                     </span>
                     <h3 className="mt-4 text-2xl font-semibold text-white">{s.name}</h3>
                     <div className="mt-3 text-lg font-semibold text-lime-400">{s.price}</div>
                     <p className="mt-3 text-sm leading-7 text-zinc-400">{s.blurb}</p>
-                    <div className="mt-5 grid grid-cols-3 gap-3 text-sm">
-                      <div className="rounded-2xl bg-white/5 p-3">
+                    <div className="mt-6 grid grid-cols-3 gap-2.5 text-sm">
+                      <div className="rounded-xl bg-white/5 p-3">
                         <div className="text-lg font-semibold text-white">{s.range}</div>
                         <div className="mt-1 text-zinc-400">Range</div>
                       </div>
-                      <div className="rounded-2xl bg-white/5 p-3">
+                      <div className="rounded-xl bg-white/5 p-3">
                         <div className="text-lg font-semibold text-white">{s.top}</div>
                         <div className="mt-1 text-zinc-400">Top speed</div>
                       </div>
-                      <div className="rounded-2xl bg-white/5 p-3">
+                      <div className="rounded-xl bg-white/5 p-3">
                         <div className="text-lg font-semibold text-white">{s.charge}</div>
                         <div className="mt-1 text-zinc-400">Recharge</div>
                       </div>
                     </div>
                     <Link
                       to="/contact"
-                      className="mt-6 inline-flex items-center rounded-full bg-white px-5 py-3 font-semibold text-zinc-950 transition hover:bg-zinc-100"
+                      className="mt-6 inline-flex w-fit items-center rounded-full bg-white px-5 py-3 font-semibold text-zinc-950 transition hover:bg-zinc-100"
                     >
                       Book a test ride <IconArrow size={16} className="ml-2" />
                     </Link>
@@ -92,7 +97,7 @@ export default function Scooters() {
       <section className="bg-zinc-950 py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="rounded-[2rem] border border-white/10 bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 px-6 py-10 text-center shadow-2xl shadow-black/20 sm:px-8 lg:px-10">
+            <div className="rounded-4xl border border-white/10 bg-linear-to-r from-zinc-900 via-zinc-800 to-zinc-900 px-6 py-10 text-center shadow-2xl shadow-black/20 sm:px-8 lg:px-10">
               <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Not sure which model is right for you?
               </h2>

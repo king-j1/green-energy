@@ -13,7 +13,7 @@ export const scooters = [
     range: "110 km",
     top: "90 km/h",
     charge: "Swap · 6s",
-    img: "/img/pulse-s.jpg",
+    img: "/img/electric scooter.webp",
     blurb:
       "The everyday commuter. Nimble, light, and built for weaving through Accra traffic.",
   },
@@ -25,7 +25,7 @@ export const scooters = [
     range: "140 km",
     top: "110 km/h",
     charge: "Swap · 6s",
-    img: "/img/pulse-x.jpg",
+    img: "/img/elect bike2.jpeg",
     blurb:
       "Dual-battery performance with instant torque and adaptive smart-ride modes.",
   },
@@ -37,7 +37,7 @@ export const scooters = [
     range: "120 km",
     top: "80 km/h",
     charge: "Swap · 6s",
-    img: "/img/cargo-one.jpg",
+    img: "/img/ele bike1.jpeg",
     blurb:
       "A workhorse for deliveries and small business — reinforced rack, all-day range.",
   },
@@ -49,7 +49,7 @@ export const scooters = [
     range: "85 km",
     top: "65 km/h",
     charge: "Swap · 6s",
-    img: "/img/lite-e.jpg",
+    img: "/img/ele bik.webp",
     blurb:
       "The most affordable way in. Perfect first electric ride for new commuters.",
   },
@@ -61,7 +61,7 @@ export const scooters = [
     range: "150 km",
     top: "105 km/h",
     charge: "Swap · 6s",
-    img: "/img/trail-x.jpg",
+    img: "/img/ele bike.jpeg",
     blurb:
       "Raised suspension and rugged tyres for rough roads beyond the city limits.",
   },
@@ -73,7 +73,7 @@ export const scooters = [
     range: "170 km",
     top: "120 km/h",
     charge: "Swap · 6s",
-    img: "/img/pulse-pro.jpg",
+    img: "/img/ele1sco.jpeg",
     blurb:
       "Our flagship. Carbon trim, premium dash, and the longest range we make.",
   },

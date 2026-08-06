@@ -218,14 +218,14 @@ export default function Contact() {
                     <span className="mt-0.5 flex h-10 w-10 items-center justify-center rounded-full bg-lime-400/10 text-lime-400"><IconPhone /></span>
                     <div>
                       <div className="font-semibold text-white">Call us</div>
-                      <div className="text-sm text-zinc-400">+233 50 000 0000</div>
+                      <div className="text-sm text-zinc-400">+233 24 244 5665</div>
                     </div>
                   </div>
                   <div className="flex items-start gap-3 rounded-2xl bg-white/5 p-4">
                     <span className="mt-0.5 flex h-10 w-10 items-center justify-center rounded-full bg-lime-400/10 text-lime-400"><IconMail /></span>
                     <div>
                       <div className="font-semibold text-white">Email</div>
-                      <div className="text-sm text-zinc-400">hello@xy.com</div>
+                      <div className="text-sm text-zinc-400">vascogalley@yahoo.com</div>
                     </div>
                   </div>
                   <div className="flex items-start gap-3 rounded-2xl bg-white/5 p-4">

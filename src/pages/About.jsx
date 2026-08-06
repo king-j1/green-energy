@@ -73,7 +73,7 @@ export default function About() {
 
           <Reveal delay={120}>
             <img
-              src="/img/cargo-one.jpg"
+              src="/img/elec bike speed .jpg"
               alt="Electric rider on a city street"
               className="h-full w-full rounded-[2rem] border border-white/10 object-cover shadow-2xl shadow-black/20"
             />
